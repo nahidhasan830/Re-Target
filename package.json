@@ -64,7 +64,7 @@
     "drizzle-kit": "^0.31.11",
     "esbuild": "^0.28.2",
     "typescript": "^6.0.3",
-    "wrangler": "^4.145.0"
+    "wrangler": "^4.171.0"
   },
   "private": true,
   "overrides": {
